@@ -10,9 +10,7 @@ Call it from `.github/workflows/dependabot-auto-merge.yml`, pinned to a full com
 
 ```yaml
 name: Dependabot auto-merge
-on:
-  pull_request_target:
-    types: [opened, reopened, synchronize]
+on: pull_request
 permissions:
   contents: write
   pull-requests: write
